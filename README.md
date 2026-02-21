@@ -1,5 +1,7 @@
 # FinSight AI
 
+Live at;- https://finsight-ai-lovat.vercel.app/
+
 AI-powered financial intelligence platform built with Next.js 14 and Tailwind CSS.
 
 ## Getting Started
